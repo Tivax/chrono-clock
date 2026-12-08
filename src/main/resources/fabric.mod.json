@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "chrono_clock",
+  "version": "${version}",
+  "name": "Chrono Clock",
+  "description": "A special clock. Cheats death once every 10 minutes, and right-click slows time for everyone else in a dark 15-block zone.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/chrono_clock/icon.png",
+  "environment": "*",
+  "entrypoints": { "main": ["com.chronoclock.ChronoClockMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

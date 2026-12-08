@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["GEG", "ECE", "GNG"],
+  "key": {
+    "G": "minecraft:gold_block",
+    "E": "minecraft:echo_shard",
+    "C": "minecraft:clock",
+    "N": "minecraft:nether_star"
+  },
+  "result": { "id": "chrono_clock:chrono_clock", "count": 1 }
+}
